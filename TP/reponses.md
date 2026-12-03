@@ -1,7 +1,6 @@
 # TP1 — SOAP et WSDL — Réponses
 
-**Étudiants :** 24073 / 24069  
-**Année :** 2026-2027
+**Étudiants :** 24073
 
 ---
 
